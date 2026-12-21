@@ -9,6 +9,13 @@ Designed and built by **[Nelly Almaktoum](https://github.com/nelmkt)**, technica
 
 [Portfolio](https://nelmkt.com) - [GitHub](https://github.com/nelmkt) - [LinkedIn](https://www.linkedin.com/in/nelmkt/)
 
+[![CI](https://github.com/nelmkt/Maeen/actions/workflows/ci.yml/badge.svg)](https://github.com/nelmkt/Maeen/actions/workflows/ci.yml)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](requirements.txt)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)](#)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)](#)
+[![Tested with pytest](https://img.shields.io/badge/tested%20with-pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)](tests)
+[![Accuracy](https://img.shields.io/badge/fault%20accuracy-94.1%25-2fbf71?style=flat)](reports/EVALUATION.md)
+
 ﴿ قُلْ أَرَأَيْتُمْ إِنْ أَصْبَحَ مَاؤُكُمْ غَوْرًا فَمَن يَأْتِيكُم بِمَاءٍ مَّعِينٍ ﴾ (الملك: ٣٠)
 *"Say: Have you considered: if your water were to sink away, who could bring you flowing water?"*
 
